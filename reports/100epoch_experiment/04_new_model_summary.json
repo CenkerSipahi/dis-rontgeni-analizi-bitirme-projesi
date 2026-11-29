@@ -1,0 +1,39 @@
+{
+  "weights": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\runs_100epoch\\cavity_100epoch\\weights\\best.pt",
+  "mAP50": 0.7868814923019055,
+  "mAP50_95": 0.535144281040291,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "Implant",
+      "precision": 0.9156708009620996,
+      "recall": 0.9396775902907409,
+      "AP50": 0.9541396512067659,
+      "mAP50_95": 0.6363480025070649
+    },
+    {
+      "class_id": 1,
+      "class_name": "Fillings",
+      "precision": 0.7614762167268422,
+      "recall": 0.8888888888888888,
+      "AP50": 0.8835238351628282,
+      "mAP50_95": 0.5925712804728477
+    },
+    {
+      "class_id": 2,
+      "class_name": "Impacted Tooth",
+      "precision": 0.8487848861773026,
+      "recall": 0.7019296101286441,
+      "AP50": 0.877844179541649,
+      "mAP50_95": 0.6288747626195568
+    },
+    {
+      "class_id": 3,
+      "class_name": "Cavity",
+      "precision": 0.5320721686514212,
+      "recall": 0.36191659361557427,
+      "AP50": 0.432018303296379,
+      "mAP50_95": 0.28278307856169455
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "test_images": 250,
+  "annotated_gt": {
+    "Impacted Tooth": 221,
+    "Cavity": 747
+  },
+  "ignored_label_examples": [
+    "0-saglam-11",
+    "0-saglam-12",
+    "0-saglam-13",
+    "0-saglam-14",
+    "0-saglam-15",
+    "0-saglam-16",
+    "0-saglam-17",
+    "0-saglam-18",
+    "0-saglam-21",
+    "0-saglam-22",
+    "0-saglam-23",
+    "0-saglam-24",
+    "0-saglam-25",
+    "0-saglam-26",
+    "0-saglam-27",
+    "0-saglam-28",
+    "0-saglam-31",
+    "0-saglam-32",
+    "0-saglam-33",
+    "0-saglam-34",
+    "0-saglam-35",
+    "0-saglam-36",
+    "0-saglam-37",
+    "0-saglam-41",
+    "0-saglam-42",
+    "0-saglam-43",
+    "0-saglam-44",
+    "0-saglam-45",
+    "0-saglam-46",
+    "0-saglam-47",
+    "0-saglam-48",
+    "2-küretaj-11",
+    "2-küretaj-12",
+    "2-küretaj-13",
+    "2-küretaj-15"
+  ],
+  "AP_prediction_conf": 0.001,
+  "fixed_diagnostic_conf": 0.25,
+  "fixed_diagnostic_iou": 0.5,
+  "models": {
+    "old": {
+      "weights": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\models\\dentex_start_best.pt",
+      "classes": {
+        "Impacted Tooth": {
+          "GT_boxes": 221,
+          "AP50": 0.5213719155613245,
+          "mAP50_95": 0.26102220885474703,
+          "fixed_threshold": {
+            "tp": 71,
+            "fp": 31,
+            "fn": 150,
+            "gt": 221,
+            "pred": 102,
+            "precision": 0.696078431372549,
+            "recall": 0.3212669683257919
+          }
+        },
+        "Cavity": {
+          "GT_boxes": 747,
+          "AP50": 0.07723262853697753,
+          "mAP50_95": 0.03641040484574902,
+          "fixed_threshold": {
+            "tp": 14,
+            "fp": 21,
+            "fn": 733,
+            "gt": 747,
+            "pred": 35,
+            "precision": 0.4,
+            "recall": 0.018741633199464525
+          }
+        }
+      }
+    },
+    "new_30epoch": {
+      "weights": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\runs_v5_2\\cavity_30epoch\\weights\\best.pt",
+      "classes": {
+        "Impacted Tooth": {
+          "GT_boxes": 221,
+          "AP50": 0.9179691969518474,
+          "mAP50_95": 0.5599607935595451,
+          "fixed_threshold": {
+            "tp": 203,
+            "fp": 37,
+            "fn": 18,
+            "gt": 221,
+            "pred": 240,
+            "precision": 0.8458333333333333,
+            "recall": 0.918552036199095
+          }
+        },
+        "Cavity": {
+          "GT_boxes": 747,
+          "AP50": 0.34937568480538056,
+          "mAP50_95": 0.2533129611552186,
+          "fixed_threshold": {
+            "tp": 479,
+            "fp": 1018,
+            "fn": 268,
+            "gt": 747,
+            "pred": 1497,
+            "precision": 0.3199732798931196,
+            "recall": 0.6412315930388219
+          }
+        }
+      }
+    }
+  },
+  "differences_30epoch_minus_old": {
+    "Impacted Tooth": {
+      "AP50_points": 39.6597281390523,
+      "mAP50_95_points": 29.893858470479806,
+      "fixed_recall_points": 59.7285067873303
+    },
+    "Cavity": {
+      "AP50_points": 27.2143056268403,
+      "mAP50_95_points": 21.690255630946957,
+      "fixed_recall_points": 62.24899598393574
+    }
+  },
+  "caveats": [
+    "Only impacted tooth and cavity are evaluated; implant/fillings are unlabelled in DENTEX, not negative.",
+    "DENTEX polygon bounding rectangles may differ from Kaggle cavity boxes.",
+    "Fixed-confidence TP/FP/FN is not AP and varies with threshold; threshold was chosen before this test.",
+    "Use validation for model/threshold selection, not this test.",
+    "All output files are generated locally; source data is untouched."
+  ],
+  "missed_cavity_example_images": 12
+}

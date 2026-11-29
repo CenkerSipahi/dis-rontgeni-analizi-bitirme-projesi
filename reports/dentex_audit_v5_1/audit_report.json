@@ -1,0 +1,15 @@
+{
+  "dentex_root": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\dentex_raw",
+  "total_image_files": 3903,
+  "total_json_files": 254,
+  "json_types": {
+    "json_labelme_test": 250,
+    "json_other_coco": 2,
+    "json_disease_coco": 2,
+    "candidate_training_json": 1
+  },
+  "disease_training_json": [
+    "training_data\\quadrant-enumeration-disease\\train_quadrant_enumeration_disease.json"
+  ],
+  "warning": "Etiketi olmayan veya yalnizca quadrant/dis numarasi etiketi bulunan goruntuler Cavity negatif ornegi olarak eklenmez. Test verileri train/valid icin kullanilmaz."
+}

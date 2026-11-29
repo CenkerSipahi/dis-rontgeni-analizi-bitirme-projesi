@@ -1,0 +1,12 @@
+﻿folder,images,json_files
+.,0,1
+test_data\disease\input,250,0
+test_data\disease\label,0,250
+training_data\quadrant,0,1
+training_data\quadrant\xrays,693,0
+training_data\quadrant-enumeration-disease,0,1
+training_data\quadrant-enumeration-disease\xrays,705,0
+training_data\quadrant_enumeration,0,1
+training_data\quadrant_enumeration\xrays,634,0
+training_data\unlabelled\xrays,1571,0
+validation_data\quadrant_enumeration_disease\xrays,50,0

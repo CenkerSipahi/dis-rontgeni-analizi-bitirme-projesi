@@ -1,0 +1,114 @@
+{
+  "validation_images": 121,
+  "cavity_gt_boxes": 43,
+  "weights": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\runs_v5_2\\cavity_30epoch\\weights\\best.pt",
+  "IoU_threshold": 0.5,
+  "fixed_0_25": {
+    "confidence": 0.25,
+    "tp": 29,
+    "fp": 69,
+    "fn": 14,
+    "precision": 0.29591836734693877,
+    "recall": 0.6744186046511628,
+    "f1": 0.4113475177304965
+  },
+  "best_f1_in_grid": {
+    "confidence": 0.6,
+    "tp": 19,
+    "fp": 15,
+    "fn": 24,
+    "precision": 0.5588235294117647,
+    "recall": 0.4418604651162791,
+    "f1": 0.49350649350649345
+  },
+  "thresholds": [
+    {
+      "confidence": 0.25,
+      "tp": 29,
+      "fp": 69,
+      "fn": 14,
+      "precision": 0.29591836734693877,
+      "recall": 0.6744186046511628,
+      "f1": 0.4113475177304965
+    },
+    {
+      "confidence": 0.3,
+      "tp": 28,
+      "fp": 62,
+      "fn": 15,
+      "precision": 0.3111111111111111,
+      "recall": 0.6511627906976745,
+      "f1": 0.42105263157894735
+    },
+    {
+      "confidence": 0.35,
+      "tp": 26,
+      "fp": 51,
+      "fn": 17,
+      "precision": 0.33766233766233766,
+      "recall": 0.6046511627906976,
+      "f1": 0.43333333333333335
+    },
+    {
+      "confidence": 0.4,
+      "tp": 24,
+      "fp": 40,
+      "fn": 19,
+      "precision": 0.375,
+      "recall": 0.5581395348837209,
+      "f1": 0.4485981308411215
+    },
+    {
+      "confidence": 0.45,
+      "tp": 24,
+      "fp": 33,
+      "fn": 19,
+      "precision": 0.42105263157894735,
+      "recall": 0.5581395348837209,
+      "f1": 0.48
+    },
+    {
+      "confidence": 0.5,
+      "tp": 22,
+      "fp": 27,
+      "fn": 21,
+      "precision": 0.4489795918367347,
+      "recall": 0.5116279069767442,
+      "f1": 0.47826086956521735
+    },
+    {
+      "confidence": 0.55,
+      "tp": 20,
+      "fp": 21,
+      "fn": 23,
+      "precision": 0.4878048780487805,
+      "recall": 0.46511627906976744,
+      "f1": 0.4761904761904762
+    },
+    {
+      "confidence": 0.6,
+      "tp": 19,
+      "fp": 15,
+      "fn": 24,
+      "precision": 0.5588235294117647,
+      "recall": 0.4418604651162791,
+      "f1": 0.49350649350649345
+    }
+  ],
+  "unmatched_geometry_counts": {
+    "0.25": {
+      "unmatched_low_overlap": 7,
+      "unmatched_no_overlap": 55,
+      "unmatched_moderate_overlap_or_duplicate": 7
+    },
+    "0.6": {
+      "unmatched_low_overlap": 2,
+      "unmatched_no_overlap": 10,
+      "unmatched_moderate_overlap_or_duplicate": 3
+    }
+  },
+  "ignored_label_issues": {
+    "duplicate_boxes_ignored": 780
+  },
+  "warning": "Validation-only descriptive threshold selection. No test data used. Unmatched boxes are not clinical false diagnoses; missing labels, tooth-vs-lesion bounding conventions and duplicate detections can affect geometry. F1-optimized threshold may sacrifice recall; choose according to target."
+}

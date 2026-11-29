@@ -1,0 +1,45 @@
+{
+  "dataset": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\data_merged_v5_1",
+  "splits": {
+    "train": {
+      "images": 1742,
+      "raw_rows": 11438,
+      "unique_valid_rows": 11436,
+      "class_1_boxes": 5264,
+      "class_0_boxes": 1807,
+      "class_2_boxes": 1032,
+      "class_3_boxes": 3333,
+      "duplicate_rows": 2
+    },
+    "valid": {
+      "images": 121,
+      "raw_rows": 780,
+      "unique_valid_rows": 780,
+      "class_3_boxes": 43,
+      "class_0_boxes": 159,
+      "class_1_boxes": 540,
+      "class_2_boxes": 38
+    },
+    "test": {
+      "images": 73,
+      "raw_rows": 473,
+      "unique_valid_rows": 473,
+      "class_1_boxes": 315,
+      "class_0_boxes": 104,
+      "class_2_boxes": 32,
+      "class_3_boxes": 22
+    },
+    "dentex_valid": {
+      "images": 46,
+      "raw_rows": 173,
+      "unique_valid_rows": 173,
+      "class_3_boxes": 133,
+      "class_2_boxes": 40
+    }
+  },
+  "cross_split_exact_image_hash_count": 0,
+  "cross_split_roboflow_source_count": 0,
+  "cross_split_hash_examples": [],
+  "cross_split_source_examples": [],
+  "note": "Only exact hashes and Roboflow filename group signatures checked; patient-level leakage needs patient IDs."
+}

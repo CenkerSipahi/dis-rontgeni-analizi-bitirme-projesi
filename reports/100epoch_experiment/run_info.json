@@ -1,0 +1,12 @@
+{
+  "train_dir": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\runs_100epoch\\cavity_100epoch",
+  "best_pt": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\runs_100epoch\\cavity_100epoch\\weights\\best.pt",
+  "dataset_yaml": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\data_merged_v5_1\\dataset.yaml",
+  "epochs_requested": 100,
+  "patience": 20,
+  "imgsz": 512,
+  "batch": 4,
+  "seed": 42,
+  "start_weights": "C:\\Users\\Cenker\\Desktop\\Üniversite\\2026-2027 MMF Güz Dönemi\\Bitirme Projesi\\dental_dl_project_model_v5_1\\models\\dentex_start_best.pt",
+  "created_at": "2026-11-29T21:32:25"
+}

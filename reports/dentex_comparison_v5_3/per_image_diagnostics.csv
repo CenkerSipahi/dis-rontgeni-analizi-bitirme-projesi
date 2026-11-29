@@ -1,0 +1,1001 @@
+﻿model,image,class,gt,tp,fp,fn
+old,test_0.png,Impacted Tooth,1,0,0,1
+old,test_1.png,Impacted Tooth,1,1,0,0
+old,test_10.png,Impacted Tooth,1,1,1,0
+old,test_100.png,Impacted Tooth,0,0,0,0
+old,test_101.png,Impacted Tooth,2,1,0,1
+old,test_102.png,Impacted Tooth,0,0,0,0
+old,test_103.png,Impacted Tooth,2,0,0,2
+old,test_104.png,Impacted Tooth,0,0,0,0
+old,test_105.png,Impacted Tooth,4,2,1,2
+old,test_106.png,Impacted Tooth,2,0,1,2
+old,test_107.png,Impacted Tooth,0,0,0,0
+old,test_108.png,Impacted Tooth,0,0,0,0
+old,test_109.png,Impacted Tooth,0,0,0,0
+old,test_11.png,Impacted Tooth,4,1,0,3
+old,test_110.png,Impacted Tooth,0,0,0,0
+old,test_111.png,Impacted Tooth,4,2,0,2
+old,test_112.png,Impacted Tooth,0,0,1,0
+old,test_113.png,Impacted Tooth,0,0,0,0
+old,test_114.png,Impacted Tooth,0,0,0,0
+old,test_115.png,Impacted Tooth,0,0,0,0
+old,test_116.png,Impacted Tooth,0,0,0,0
+old,test_117.png,Impacted Tooth,4,0,0,4
+old,test_118.png,Impacted Tooth,1,0,0,1
+old,test_119.png,Impacted Tooth,1,1,1,0
+old,test_12.png,Impacted Tooth,2,1,0,1
+old,test_120.png,Impacted Tooth,1,1,0,0
+old,test_121.png,Impacted Tooth,4,2,0,2
+old,test_122.png,Impacted Tooth,4,1,0,3
+old,test_123.png,Impacted Tooth,0,0,0,0
+old,test_124.png,Impacted Tooth,3,0,0,3
+old,test_125.png,Impacted Tooth,4,1,0,3
+old,test_126.png,Impacted Tooth,0,0,0,0
+old,test_127.png,Impacted Tooth,0,0,0,0
+old,test_128.png,Impacted Tooth,1,0,0,1
+old,test_129.png,Impacted Tooth,0,0,0,0
+old,test_13.png,Impacted Tooth,0,0,0,0
+old,test_130.png,Impacted Tooth,3,0,0,3
+old,test_131.png,Impacted Tooth,4,2,0,2
+old,test_132.png,Impacted Tooth,0,0,0,0
+old,test_133.png,Impacted Tooth,4,0,0,4
+old,test_134.png,Impacted Tooth,1,0,0,1
+old,test_135.png,Impacted Tooth,2,1,1,1
+old,test_136.png,Impacted Tooth,0,0,1,0
+old,test_137.png,Impacted Tooth,0,0,0,0
+old,test_138.png,Impacted Tooth,4,1,0,3
+old,test_139.png,Impacted Tooth,0,0,0,0
+old,test_14.png,Impacted Tooth,0,0,0,0
+old,test_140.png,Impacted Tooth,4,0,0,4
+old,test_141.png,Impacted Tooth,2,2,0,0
+old,test_142.png,Impacted Tooth,4,1,0,3
+old,test_143.png,Impacted Tooth,2,0,0,2
+old,test_144.png,Impacted Tooth,0,0,1,0
+old,test_145.png,Impacted Tooth,0,0,0,0
+old,test_146.png,Impacted Tooth,0,0,0,0
+old,test_147.png,Impacted Tooth,0,0,0,0
+old,test_148.png,Impacted Tooth,0,0,0,0
+old,test_149.png,Impacted Tooth,0,0,0,0
+old,test_15.png,Impacted Tooth,1,0,0,1
+old,test_150.png,Impacted Tooth,0,0,0,0
+old,test_151.png,Impacted Tooth,0,0,0,0
+old,test_152.png,Impacted Tooth,0,0,0,0
+old,test_153.png,Impacted Tooth,0,0,0,0
+old,test_154.png,Impacted Tooth,0,0,0,0
+old,test_155.png,Impacted Tooth,0,0,0,0
+old,test_156.png,Impacted Tooth,3,2,0,1
+old,test_157.png,Impacted Tooth,0,0,0,0
+old,test_158.png,Impacted Tooth,0,0,0,0
+old,test_159.png,Impacted Tooth,0,0,2,0
+old,test_16.png,Impacted Tooth,0,0,0,0
+old,test_160.png,Impacted Tooth,0,0,0,0
+old,test_161.png,Impacted Tooth,0,0,1,0
+old,test_162.png,Impacted Tooth,0,0,0,0
+old,test_163.png,Impacted Tooth,0,0,2,0
+old,test_164.png,Impacted Tooth,0,0,0,0
+old,test_165.png,Impacted Tooth,0,0,0,0
+old,test_166.png,Impacted Tooth,3,2,0,1
+old,test_167.png,Impacted Tooth,0,0,0,0
+old,test_168.png,Impacted Tooth,2,0,0,2
+old,test_169.png,Impacted Tooth,1,0,0,1
+old,test_17.png,Impacted Tooth,0,0,0,0
+old,test_170.png,Impacted Tooth,0,0,0,0
+old,test_171.png,Impacted Tooth,0,0,1,0
+old,test_172.png,Impacted Tooth,3,1,0,2
+old,test_173.png,Impacted Tooth,0,0,0,0
+old,test_174.png,Impacted Tooth,2,1,0,1
+old,test_175.png,Impacted Tooth,3,1,0,2
+old,test_176.png,Impacted Tooth,0,0,0,0
+old,test_177.png,Impacted Tooth,0,0,0,0
+old,test_178.png,Impacted Tooth,0,0,1,0
+old,test_179.png,Impacted Tooth,0,0,0,0
+old,test_18.png,Impacted Tooth,0,0,0,0
+old,test_180.png,Impacted Tooth,4,1,0,3
+old,test_181.png,Impacted Tooth,0,0,0,0
+old,test_182.png,Impacted Tooth,0,0,0,0
+old,test_183.png,Impacted Tooth,0,0,0,0
+old,test_184.png,Impacted Tooth,0,0,0,0
+old,test_185.png,Impacted Tooth,0,0,0,0
+old,test_186.png,Impacted Tooth,4,0,0,4
+old,test_187.png,Impacted Tooth,0,0,0,0
+old,test_188.png,Impacted Tooth,4,2,0,2
+old,test_189.png,Impacted Tooth,0,0,1,0
+old,test_19.png,Impacted Tooth,0,0,0,0
+old,test_190.png,Impacted Tooth,1,0,0,1
+old,test_191.png,Impacted Tooth,3,1,0,2
+old,test_192.png,Impacted Tooth,0,0,0,0
+old,test_193.png,Impacted Tooth,1,1,0,0
+old,test_194.png,Impacted Tooth,0,0,0,0
+old,test_195.png,Impacted Tooth,3,0,0,3
+old,test_196.png,Impacted Tooth,0,0,0,0
+old,test_197.png,Impacted Tooth,4,1,0,3
+old,test_198.png,Impacted Tooth,0,0,0,0
+old,test_199.png,Impacted Tooth,0,0,0,0
+old,test_2.png,Impacted Tooth,0,0,0,0
+old,test_20.png,Impacted Tooth,3,0,0,3
+old,test_200.png,Impacted Tooth,0,0,0,0
+old,test_201.png,Impacted Tooth,2,1,1,1
+old,test_202.png,Impacted Tooth,0,0,0,0
+old,test_203.png,Impacted Tooth,0,0,0,0
+old,test_204.png,Impacted Tooth,3,0,0,3
+old,test_205.png,Impacted Tooth,0,0,0,0
+old,test_206.png,Impacted Tooth,0,0,0,0
+old,test_207.png,Impacted Tooth,0,0,0,0
+old,test_208.png,Impacted Tooth,0,0,0,0
+old,test_209.png,Impacted Tooth,0,0,0,0
+old,test_21.png,Impacted Tooth,4,1,0,3
+old,test_210.png,Impacted Tooth,0,0,0,0
+old,test_211.png,Impacted Tooth,4,0,0,4
+old,test_212.png,Impacted Tooth,0,0,1,0
+old,test_213.png,Impacted Tooth,1,0,0,1
+old,test_214.png,Impacted Tooth,0,0,0,0
+old,test_215.png,Impacted Tooth,0,0,0,0
+old,test_216.png,Impacted Tooth,0,0,1,0
+old,test_217.png,Impacted Tooth,4,0,0,4
+old,test_218.png,Impacted Tooth,0,0,0,0
+old,test_219.png,Impacted Tooth,4,2,0,2
+old,test_22.png,Impacted Tooth,0,0,0,0
+old,test_220.png,Impacted Tooth,1,0,0,1
+old,test_221.png,Impacted Tooth,0,0,0,0
+old,test_222.png,Impacted Tooth,0,0,1,0
+old,test_223.png,Impacted Tooth,0,0,0,0
+old,test_224.png,Impacted Tooth,0,0,0,0
+old,test_225.png,Impacted Tooth,0,0,0,0
+old,test_226.png,Impacted Tooth,2,0,0,2
+old,test_227.png,Impacted Tooth,0,0,0,0
+old,test_228.png,Impacted Tooth,0,0,0,0
+old,test_229.png,Impacted Tooth,0,0,0,0
+old,test_23.png,Impacted Tooth,0,0,0,0
+old,test_230.png,Impacted Tooth,3,2,0,1
+old,test_231.png,Impacted Tooth,0,0,0,0
+old,test_232.png,Impacted Tooth,2,1,0,1
+old,test_233.png,Impacted Tooth,0,0,0,0
+old,test_234.png,Impacted Tooth,0,0,0,0
+old,test_235.png,Impacted Tooth,0,0,0,0
+old,test_236.png,Impacted Tooth,0,0,0,0
+old,test_237.png,Impacted Tooth,1,1,0,0
+old,test_238.png,Impacted Tooth,0,0,0,0
+old,test_239.png,Impacted Tooth,0,0,0,0
+old,test_24.png,Impacted Tooth,4,1,0,3
+old,test_240.png,Impacted Tooth,1,1,0,0
+old,test_241.png,Impacted Tooth,0,0,0,0
+old,test_242.png,Impacted Tooth,0,0,0,0
+old,test_243.png,Impacted Tooth,3,1,0,2
+old,test_244.png,Impacted Tooth,2,0,0,2
+old,test_245.png,Impacted Tooth,0,0,0,0
+old,test_246.png,Impacted Tooth,1,1,0,0
+old,test_247.png,Impacted Tooth,0,0,0,0
+old,test_248.png,Impacted Tooth,0,0,0,0
+old,test_249.png,Impacted Tooth,0,0,0,0
+old,test_25.png,Impacted Tooth,0,0,0,0
+old,test_26.png,Impacted Tooth,0,0,0,0
+old,test_27.png,Impacted Tooth,0,0,0,0
+old,test_28.png,Impacted Tooth,2,1,0,1
+old,test_29.png,Impacted Tooth,4,2,1,2
+old,test_3.png,Impacted Tooth,0,0,0,0
+old,test_30.png,Impacted Tooth,0,0,0,0
+old,test_31.png,Impacted Tooth,0,0,0,0
+old,test_32.png,Impacted Tooth,0,0,0,0
+old,test_33.png,Impacted Tooth,0,0,0,0
+old,test_34.png,Impacted Tooth,0,0,0,0
+old,test_35.png,Impacted Tooth,0,0,1,0
+old,test_36.png,Impacted Tooth,4,0,0,4
+old,test_37.png,Impacted Tooth,0,0,0,0
+old,test_38.png,Impacted Tooth,1,1,0,0
+old,test_39.png,Impacted Tooth,0,0,0,0
+old,test_4.png,Impacted Tooth,0,0,0,0
+old,test_40.png,Impacted Tooth,0,0,0,0
+old,test_41.png,Impacted Tooth,0,0,2,0
+old,test_42.png,Impacted Tooth,3,1,0,2
+old,test_43.png,Impacted Tooth,2,2,0,0
+old,test_44.png,Impacted Tooth,0,0,0,0
+old,test_45.png,Impacted Tooth,0,0,0,0
+old,test_46.png,Impacted Tooth,1,0,1,1
+old,test_47.png,Impacted Tooth,0,0,0,0
+old,test_48.png,Impacted Tooth,0,0,0,0
+old,test_49.png,Impacted Tooth,4,2,0,2
+old,test_5.png,Impacted Tooth,1,1,0,0
+old,test_50.png,Impacted Tooth,0,0,0,0
+old,test_51.png,Impacted Tooth,1,0,0,1
+old,test_52.png,Impacted Tooth,0,0,0,0
+old,test_53.png,Impacted Tooth,0,0,0,0
+old,test_54.png,Impacted Tooth,1,0,0,1
+old,test_55.png,Impacted Tooth,0,0,0,0
+old,test_56.png,Impacted Tooth,0,0,0,0
+old,test_57.png,Impacted Tooth,4,2,0,2
+old,test_58.png,Impacted Tooth,0,0,0,0
+old,test_59.png,Impacted Tooth,0,0,0,0
+old,test_6.png,Impacted Tooth,2,0,0,2
+old,test_60.png,Impacted Tooth,0,0,2,0
+old,test_61.png,Impacted Tooth,0,0,0,0
+old,test_62.png,Impacted Tooth,4,2,0,2
+old,test_63.png,Impacted Tooth,1,1,0,0
+old,test_64.png,Impacted Tooth,0,0,0,0
+old,test_65.png,Impacted Tooth,4,2,0,2
+old,test_66.png,Impacted Tooth,0,0,0,0
+old,test_67.png,Impacted Tooth,0,0,0,0
+old,test_68.png,Impacted Tooth,0,0,0,0
+old,test_69.png,Impacted Tooth,4,2,0,2
+old,test_7.png,Impacted Tooth,0,0,0,0
+old,test_70.png,Impacted Tooth,0,0,1,0
+old,test_71.png,Impacted Tooth,3,0,1,3
+old,test_72.png,Impacted Tooth,0,0,0,0
+old,test_73.png,Impacted Tooth,0,0,0,0
+old,test_74.png,Impacted Tooth,0,0,0,0
+old,test_75.png,Impacted Tooth,0,0,1,0
+old,test_76.png,Impacted Tooth,0,0,0,0
+old,test_77.png,Impacted Tooth,1,0,0,1
+old,test_78.png,Impacted Tooth,0,0,0,0
+old,test_79.png,Impacted Tooth,1,1,0,0
+old,test_8.png,Impacted Tooth,1,0,0,1
+old,test_80.png,Impacted Tooth,1,1,0,0
+old,test_81.png,Impacted Tooth,0,0,0,0
+old,test_82.png,Impacted Tooth,0,0,0,0
+old,test_83.png,Impacted Tooth,0,0,0,0
+old,test_84.png,Impacted Tooth,2,0,0,2
+old,test_85.png,Impacted Tooth,0,0,0,0
+old,test_86.png,Impacted Tooth,1,0,0,1
+old,test_87.png,Impacted Tooth,0,0,0,0
+old,test_88.png,Impacted Tooth,0,0,0,0
+old,test_89.png,Impacted Tooth,0,0,1,0
+old,test_9.png,Impacted Tooth,0,0,0,0
+old,test_90.png,Impacted Tooth,0,0,0,0
+old,test_91.png,Impacted Tooth,0,0,0,0
+old,test_92.png,Impacted Tooth,1,1,0,0
+old,test_93.png,Impacted Tooth,0,0,0,0
+old,test_94.png,Impacted Tooth,0,0,0,0
+old,test_95.png,Impacted Tooth,0,0,0,0
+old,test_96.png,Impacted Tooth,1,0,0,1
+old,test_97.png,Impacted Tooth,1,1,0,0
+old,test_98.png,Impacted Tooth,0,0,0,0
+old,test_99.png,Impacted Tooth,2,1,0,1
+old,test_0.png,Cavity,3,0,0,3
+old,test_1.png,Cavity,3,0,0,3
+old,test_10.png,Cavity,2,0,0,2
+old,test_100.png,Cavity,0,0,0,0
+old,test_101.png,Cavity,4,0,0,4
+old,test_102.png,Cavity,3,0,1,3
+old,test_103.png,Cavity,6,0,0,6
+old,test_104.png,Cavity,3,0,0,3
+old,test_105.png,Cavity,3,0,0,3
+old,test_106.png,Cavity,1,0,0,1
+old,test_107.png,Cavity,2,0,0,2
+old,test_108.png,Cavity,5,1,0,4
+old,test_109.png,Cavity,2,0,0,2
+old,test_11.png,Cavity,2,0,1,2
+old,test_110.png,Cavity,4,0,0,4
+old,test_111.png,Cavity,4,0,0,4
+old,test_112.png,Cavity,7,0,0,7
+old,test_113.png,Cavity,2,0,0,2
+old,test_114.png,Cavity,13,0,0,13
+old,test_115.png,Cavity,0,0,0,0
+old,test_116.png,Cavity,2,0,0,2
+old,test_117.png,Cavity,3,0,0,3
+old,test_118.png,Cavity,2,0,0,2
+old,test_119.png,Cavity,2,0,0,2
+old,test_12.png,Cavity,0,0,0,0
+old,test_120.png,Cavity,7,0,0,7
+old,test_121.png,Cavity,0,0,0,0
+old,test_122.png,Cavity,3,0,0,3
+old,test_123.png,Cavity,2,0,0,2
+old,test_124.png,Cavity,9,0,0,9
+old,test_125.png,Cavity,11,1,0,10
+old,test_126.png,Cavity,2,0,0,2
+old,test_127.png,Cavity,1,0,0,1
+old,test_128.png,Cavity,2,0,0,2
+old,test_129.png,Cavity,3,0,0,3
+old,test_13.png,Cavity,1,0,0,1
+old,test_130.png,Cavity,4,0,0,4
+old,test_131.png,Cavity,3,1,0,2
+old,test_132.png,Cavity,1,0,0,1
+old,test_133.png,Cavity,7,0,0,7
+old,test_134.png,Cavity,1,0,0,1
+old,test_135.png,Cavity,4,0,0,4
+old,test_136.png,Cavity,2,0,0,2
+old,test_137.png,Cavity,2,0,0,2
+old,test_138.png,Cavity,3,0,0,3
+old,test_139.png,Cavity,3,0,0,3
+old,test_14.png,Cavity,1,0,0,1
+old,test_140.png,Cavity,6,1,0,5
+old,test_141.png,Cavity,3,0,2,3
+old,test_142.png,Cavity,1,0,0,1
+old,test_143.png,Cavity,4,0,0,4
+old,test_144.png,Cavity,4,0,0,4
+old,test_145.png,Cavity,6,0,0,6
+old,test_146.png,Cavity,2,0,0,2
+old,test_147.png,Cavity,8,0,0,8
+old,test_148.png,Cavity,2,0,0,2
+old,test_149.png,Cavity,3,1,0,2
+old,test_15.png,Cavity,2,0,0,2
+old,test_150.png,Cavity,1,0,0,1
+old,test_151.png,Cavity,4,0,0,4
+old,test_152.png,Cavity,10,0,0,10
+old,test_153.png,Cavity,7,0,1,7
+old,test_154.png,Cavity,1,0,0,1
+old,test_155.png,Cavity,3,0,0,3
+old,test_156.png,Cavity,4,0,0,4
+old,test_157.png,Cavity,1,0,0,1
+old,test_158.png,Cavity,5,0,1,5
+old,test_159.png,Cavity,5,0,0,5
+old,test_16.png,Cavity,1,0,0,1
+old,test_160.png,Cavity,5,0,0,5
+old,test_161.png,Cavity,8,1,1,7
+old,test_162.png,Cavity,3,0,0,3
+old,test_163.png,Cavity,1,0,0,1
+old,test_164.png,Cavity,0,0,0,0
+old,test_165.png,Cavity,3,0,0,3
+old,test_166.png,Cavity,4,0,0,4
+old,test_167.png,Cavity,6,0,0,6
+old,test_168.png,Cavity,2,0,0,2
+old,test_169.png,Cavity,0,0,0,0
+old,test_17.png,Cavity,3,0,0,3
+old,test_170.png,Cavity,2,0,0,2
+old,test_171.png,Cavity,3,0,0,3
+old,test_172.png,Cavity,5,0,0,5
+old,test_173.png,Cavity,3,0,0,3
+old,test_174.png,Cavity,2,0,0,2
+old,test_175.png,Cavity,2,0,0,2
+old,test_176.png,Cavity,2,0,0,2
+old,test_177.png,Cavity,4,0,0,4
+old,test_178.png,Cavity,2,0,0,2
+old,test_179.png,Cavity,1,0,0,1
+old,test_18.png,Cavity,8,0,0,8
+old,test_180.png,Cavity,1,0,0,1
+old,test_181.png,Cavity,2,0,0,2
+old,test_182.png,Cavity,4,0,0,4
+old,test_183.png,Cavity,1,0,0,1
+old,test_184.png,Cavity,1,0,0,1
+old,test_185.png,Cavity,2,0,1,2
+old,test_186.png,Cavity,3,1,0,2
+old,test_187.png,Cavity,3,0,0,3
+old,test_188.png,Cavity,4,0,0,4
+old,test_189.png,Cavity,2,0,0,2
+old,test_19.png,Cavity,4,0,0,4
+old,test_190.png,Cavity,0,0,0,0
+old,test_191.png,Cavity,1,0,0,1
+old,test_192.png,Cavity,0,0,0,0
+old,test_193.png,Cavity,2,0,0,2
+old,test_194.png,Cavity,2,0,0,2
+old,test_195.png,Cavity,2,0,0,2
+old,test_196.png,Cavity,0,0,0,0
+old,test_197.png,Cavity,1,0,0,1
+old,test_198.png,Cavity,2,0,0,2
+old,test_199.png,Cavity,8,0,0,8
+old,test_2.png,Cavity,7,0,0,7
+old,test_20.png,Cavity,2,0,0,2
+old,test_200.png,Cavity,1,0,0,1
+old,test_201.png,Cavity,2,0,1,2
+old,test_202.png,Cavity,0,0,0,0
+old,test_203.png,Cavity,1,0,0,1
+old,test_204.png,Cavity,3,0,0,3
+old,test_205.png,Cavity,4,0,0,4
+old,test_206.png,Cavity,1,0,0,1
+old,test_207.png,Cavity,3,0,0,3
+old,test_208.png,Cavity,1,0,0,1
+old,test_209.png,Cavity,0,0,0,0
+old,test_21.png,Cavity,1,0,0,1
+old,test_210.png,Cavity,2,0,0,2
+old,test_211.png,Cavity,11,0,0,11
+old,test_212.png,Cavity,6,0,0,6
+old,test_213.png,Cavity,3,0,0,3
+old,test_214.png,Cavity,3,0,0,3
+old,test_215.png,Cavity,3,0,0,3
+old,test_216.png,Cavity,1,0,0,1
+old,test_217.png,Cavity,5,0,0,5
+old,test_218.png,Cavity,1,0,0,1
+old,test_219.png,Cavity,3,0,0,3
+old,test_22.png,Cavity,2,0,0,2
+old,test_220.png,Cavity,7,0,0,7
+old,test_221.png,Cavity,0,0,0,0
+old,test_222.png,Cavity,3,0,0,3
+old,test_223.png,Cavity,0,0,0,0
+old,test_224.png,Cavity,4,0,0,4
+old,test_225.png,Cavity,0,0,0,0
+old,test_226.png,Cavity,3,0,0,3
+old,test_227.png,Cavity,1,1,0,0
+old,test_228.png,Cavity,2,0,0,2
+old,test_229.png,Cavity,1,0,0,1
+old,test_23.png,Cavity,1,0,0,1
+old,test_230.png,Cavity,0,0,0,0
+old,test_231.png,Cavity,1,0,1,1
+old,test_232.png,Cavity,2,0,0,2
+old,test_233.png,Cavity,8,0,0,8
+old,test_234.png,Cavity,1,0,0,1
+old,test_235.png,Cavity,3,0,1,3
+old,test_236.png,Cavity,2,0,0,2
+old,test_237.png,Cavity,0,0,0,0
+old,test_238.png,Cavity,3,0,0,3
+old,test_239.png,Cavity,3,0,0,3
+old,test_24.png,Cavity,0,0,1,0
+old,test_240.png,Cavity,6,0,0,6
+old,test_241.png,Cavity,1,0,0,1
+old,test_242.png,Cavity,1,0,0,1
+old,test_243.png,Cavity,2,0,0,2
+old,test_244.png,Cavity,0,0,0,0
+old,test_245.png,Cavity,8,0,0,8
+old,test_246.png,Cavity,2,0,1,2
+old,test_247.png,Cavity,8,0,1,8
+old,test_248.png,Cavity,5,0,0,5
+old,test_249.png,Cavity,2,0,0,2
+old,test_25.png,Cavity,3,0,0,3
+old,test_26.png,Cavity,2,0,0,2
+old,test_27.png,Cavity,6,0,1,6
+old,test_28.png,Cavity,2,0,0,2
+old,test_29.png,Cavity,3,0,0,3
+old,test_3.png,Cavity,5,0,0,5
+old,test_30.png,Cavity,7,1,1,6
+old,test_31.png,Cavity,6,0,0,6
+old,test_32.png,Cavity,6,0,0,6
+old,test_33.png,Cavity,0,0,0,0
+old,test_34.png,Cavity,3,0,0,3
+old,test_35.png,Cavity,4,0,0,4
+old,test_36.png,Cavity,6,0,0,6
+old,test_37.png,Cavity,8,1,0,7
+old,test_38.png,Cavity,3,0,0,3
+old,test_39.png,Cavity,4,0,0,4
+old,test_4.png,Cavity,5,0,0,5
+old,test_40.png,Cavity,4,0,0,4
+old,test_41.png,Cavity,3,0,0,3
+old,test_42.png,Cavity,4,0,0,4
+old,test_43.png,Cavity,1,0,0,1
+old,test_44.png,Cavity,3,0,0,3
+old,test_45.png,Cavity,5,0,0,5
+old,test_46.png,Cavity,3,0,0,3
+old,test_47.png,Cavity,1,0,2,1
+old,test_48.png,Cavity,3,0,0,3
+old,test_49.png,Cavity,2,0,0,2
+old,test_5.png,Cavity,11,1,1,10
+old,test_50.png,Cavity,6,0,0,6
+old,test_51.png,Cavity,1,0,0,1
+old,test_52.png,Cavity,4,0,0,4
+old,test_53.png,Cavity,4,0,0,4
+old,test_54.png,Cavity,0,0,0,0
+old,test_55.png,Cavity,1,0,0,1
+old,test_56.png,Cavity,5,0,0,5
+old,test_57.png,Cavity,3,0,0,3
+old,test_58.png,Cavity,0,0,0,0
+old,test_59.png,Cavity,1,0,2,1
+old,test_6.png,Cavity,1,0,0,1
+old,test_60.png,Cavity,5,0,0,5
+old,test_61.png,Cavity,4,0,0,4
+old,test_62.png,Cavity,3,0,0,3
+old,test_63.png,Cavity,2,0,0,2
+old,test_64.png,Cavity,1,0,0,1
+old,test_65.png,Cavity,4,0,0,4
+old,test_66.png,Cavity,2,0,0,2
+old,test_67.png,Cavity,3,1,0,2
+old,test_68.png,Cavity,4,0,0,4
+old,test_69.png,Cavity,3,0,0,3
+old,test_7.png,Cavity,4,1,0,3
+old,test_70.png,Cavity,3,0,0,3
+old,test_71.png,Cavity,0,0,0,0
+old,test_72.png,Cavity,1,0,0,1
+old,test_73.png,Cavity,2,0,0,2
+old,test_74.png,Cavity,7,0,0,7
+old,test_75.png,Cavity,1,0,0,1
+old,test_76.png,Cavity,2,0,0,2
+old,test_77.png,Cavity,1,0,0,1
+old,test_78.png,Cavity,0,0,0,0
+old,test_79.png,Cavity,4,0,0,4
+old,test_8.png,Cavity,6,0,0,6
+old,test_80.png,Cavity,3,0,0,3
+old,test_81.png,Cavity,1,0,0,1
+old,test_82.png,Cavity,3,1,0,2
+old,test_83.png,Cavity,1,0,0,1
+old,test_84.png,Cavity,2,0,0,2
+old,test_85.png,Cavity,2,0,0,2
+old,test_86.png,Cavity,3,0,0,3
+old,test_87.png,Cavity,1,0,0,1
+old,test_88.png,Cavity,2,0,0,2
+old,test_89.png,Cavity,6,0,0,6
+old,test_9.png,Cavity,5,0,0,5
+old,test_90.png,Cavity,0,0,0,0
+old,test_91.png,Cavity,2,0,0,2
+old,test_92.png,Cavity,2,0,0,2
+old,test_93.png,Cavity,4,0,0,4
+old,test_94.png,Cavity,1,0,0,1
+old,test_95.png,Cavity,3,0,0,3
+old,test_96.png,Cavity,3,0,0,3
+old,test_97.png,Cavity,5,0,0,5
+old,test_98.png,Cavity,2,0,0,2
+old,test_99.png,Cavity,2,0,0,2
+new_30epoch,test_0.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_1.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_10.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_100.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_101.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_102.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_103.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_104.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_105.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_106.png,Impacted Tooth,2,2,1,0
+new_30epoch,test_107.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_108.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_109.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_11.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_110.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_111.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_112.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_113.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_114.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_115.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_116.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_117.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_118.png,Impacted Tooth,1,0,0,1
+new_30epoch,test_119.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_12.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_120.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_121.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_122.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_123.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_124.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_125.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_126.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_127.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_128.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_129.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_13.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_130.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_131.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_132.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_133.png,Impacted Tooth,4,2,0,2
+new_30epoch,test_134.png,Impacted Tooth,1,0,0,1
+new_30epoch,test_135.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_136.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_137.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_138.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_139.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_14.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_140.png,Impacted Tooth,4,2,0,2
+new_30epoch,test_141.png,Impacted Tooth,2,2,1,0
+new_30epoch,test_142.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_143.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_144.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_145.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_146.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_147.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_148.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_149.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_15.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_150.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_151.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_152.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_153.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_154.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_155.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_156.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_157.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_158.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_159.png,Impacted Tooth,0,0,4,0
+new_30epoch,test_16.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_160.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_161.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_162.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_163.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_164.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_165.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_166.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_167.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_168.png,Impacted Tooth,2,1,0,1
+new_30epoch,test_169.png,Impacted Tooth,1,0,0,1
+new_30epoch,test_17.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_170.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_171.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_172.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_173.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_174.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_175.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_176.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_177.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_178.png,Impacted Tooth,0,0,2,0
+new_30epoch,test_179.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_18.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_180.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_181.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_182.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_183.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_184.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_185.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_186.png,Impacted Tooth,4,3,0,1
+new_30epoch,test_187.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_188.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_189.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_19.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_190.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_191.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_192.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_193.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_194.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_195.png,Impacted Tooth,3,2,0,1
+new_30epoch,test_196.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_197.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_198.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_199.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_2.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_20.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_200.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_201.png,Impacted Tooth,2,1,1,1
+new_30epoch,test_202.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_203.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_204.png,Impacted Tooth,3,1,0,2
+new_30epoch,test_205.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_206.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_207.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_208.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_209.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_21.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_210.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_211.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_212.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_213.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_214.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_215.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_216.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_217.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_218.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_219.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_22.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_220.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_221.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_222.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_223.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_224.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_225.png,Impacted Tooth,0,0,2,0
+new_30epoch,test_226.png,Impacted Tooth,2,2,1,0
+new_30epoch,test_227.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_228.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_229.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_23.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_230.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_231.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_232.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_233.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_234.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_235.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_236.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_237.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_238.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_239.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_24.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_240.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_241.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_242.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_243.png,Impacted Tooth,3,2,0,1
+new_30epoch,test_244.png,Impacted Tooth,2,1,0,1
+new_30epoch,test_245.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_246.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_247.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_248.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_249.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_25.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_26.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_27.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_28.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_29.png,Impacted Tooth,4,4,1,0
+new_30epoch,test_3.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_30.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_31.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_32.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_33.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_34.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_35.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_36.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_37.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_38.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_39.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_4.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_40.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_41.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_42.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_43.png,Impacted Tooth,2,1,1,1
+new_30epoch,test_44.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_45.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_46.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_47.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_48.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_49.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_5.png,Impacted Tooth,1,0,0,1
+new_30epoch,test_50.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_51.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_52.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_53.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_54.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_55.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_56.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_57.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_58.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_59.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_6.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_60.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_61.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_62.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_63.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_64.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_65.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_66.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_67.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_68.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_69.png,Impacted Tooth,4,4,0,0
+new_30epoch,test_7.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_70.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_71.png,Impacted Tooth,3,3,0,0
+new_30epoch,test_72.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_73.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_74.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_75.png,Impacted Tooth,0,0,2,0
+new_30epoch,test_76.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_77.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_78.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_79.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_8.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_80.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_81.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_82.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_83.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_84.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_85.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_86.png,Impacted Tooth,1,1,2,0
+new_30epoch,test_87.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_88.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_89.png,Impacted Tooth,0,0,1,0
+new_30epoch,test_9.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_90.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_91.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_92.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_93.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_94.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_95.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_96.png,Impacted Tooth,1,1,0,0
+new_30epoch,test_97.png,Impacted Tooth,1,0,0,1
+new_30epoch,test_98.png,Impacted Tooth,0,0,0,0
+new_30epoch,test_99.png,Impacted Tooth,2,2,0,0
+new_30epoch,test_0.png,Cavity,3,1,2,2
+new_30epoch,test_1.png,Cavity,3,0,8,3
+new_30epoch,test_10.png,Cavity,2,1,7,1
+new_30epoch,test_100.png,Cavity,0,0,2,0
+new_30epoch,test_101.png,Cavity,4,3,2,1
+new_30epoch,test_102.png,Cavity,3,3,9,0
+new_30epoch,test_103.png,Cavity,6,4,4,2
+new_30epoch,test_104.png,Cavity,3,2,6,1
+new_30epoch,test_105.png,Cavity,3,3,2,0
+new_30epoch,test_106.png,Cavity,1,1,3,0
+new_30epoch,test_107.png,Cavity,2,1,5,1
+new_30epoch,test_108.png,Cavity,5,5,7,0
+new_30epoch,test_109.png,Cavity,2,2,5,0
+new_30epoch,test_11.png,Cavity,2,1,2,1
+new_30epoch,test_110.png,Cavity,4,0,5,4
+new_30epoch,test_111.png,Cavity,4,4,3,0
+new_30epoch,test_112.png,Cavity,7,2,4,5
+new_30epoch,test_113.png,Cavity,2,2,4,0
+new_30epoch,test_114.png,Cavity,13,9,3,4
+new_30epoch,test_115.png,Cavity,0,0,0,0
+new_30epoch,test_116.png,Cavity,2,2,3,0
+new_30epoch,test_117.png,Cavity,3,2,2,1
+new_30epoch,test_118.png,Cavity,2,1,7,1
+new_30epoch,test_119.png,Cavity,2,1,7,1
+new_30epoch,test_12.png,Cavity,0,0,6,0
+new_30epoch,test_120.png,Cavity,7,6,2,1
+new_30epoch,test_121.png,Cavity,0,0,0,0
+new_30epoch,test_122.png,Cavity,3,3,8,0
+new_30epoch,test_123.png,Cavity,2,2,2,0
+new_30epoch,test_124.png,Cavity,9,4,1,5
+new_30epoch,test_125.png,Cavity,11,5,5,6
+new_30epoch,test_126.png,Cavity,2,1,0,1
+new_30epoch,test_127.png,Cavity,1,0,4,1
+new_30epoch,test_128.png,Cavity,2,1,6,1
+new_30epoch,test_129.png,Cavity,3,1,2,2
+new_30epoch,test_13.png,Cavity,1,1,3,0
+new_30epoch,test_130.png,Cavity,4,3,2,1
+new_30epoch,test_131.png,Cavity,3,3,3,0
+new_30epoch,test_132.png,Cavity,1,0,3,1
+new_30epoch,test_133.png,Cavity,7,4,1,3
+new_30epoch,test_134.png,Cavity,1,1,0,0
+new_30epoch,test_135.png,Cavity,4,3,5,1
+new_30epoch,test_136.png,Cavity,2,1,11,1
+new_30epoch,test_137.png,Cavity,2,2,7,0
+new_30epoch,test_138.png,Cavity,3,2,2,1
+new_30epoch,test_139.png,Cavity,3,1,3,2
+new_30epoch,test_14.png,Cavity,1,0,1,1
+new_30epoch,test_140.png,Cavity,6,5,3,1
+new_30epoch,test_141.png,Cavity,3,1,2,2
+new_30epoch,test_142.png,Cavity,1,1,4,0
+new_30epoch,test_143.png,Cavity,4,3,1,1
+new_30epoch,test_144.png,Cavity,4,2,6,2
+new_30epoch,test_145.png,Cavity,6,3,2,3
+new_30epoch,test_146.png,Cavity,2,2,7,0
+new_30epoch,test_147.png,Cavity,8,4,4,4
+new_30epoch,test_148.png,Cavity,2,2,6,0
+new_30epoch,test_149.png,Cavity,3,2,3,1
+new_30epoch,test_15.png,Cavity,2,2,2,0
+new_30epoch,test_150.png,Cavity,1,1,1,0
+new_30epoch,test_151.png,Cavity,4,1,2,3
+new_30epoch,test_152.png,Cavity,10,9,4,1
+new_30epoch,test_153.png,Cavity,7,6,3,1
+new_30epoch,test_154.png,Cavity,1,0,2,1
+new_30epoch,test_155.png,Cavity,3,1,3,2
+new_30epoch,test_156.png,Cavity,4,2,7,2
+new_30epoch,test_157.png,Cavity,1,1,2,0
+new_30epoch,test_158.png,Cavity,5,5,5,0
+new_30epoch,test_159.png,Cavity,5,3,2,2
+new_30epoch,test_16.png,Cavity,1,1,11,0
+new_30epoch,test_160.png,Cavity,5,3,4,2
+new_30epoch,test_161.png,Cavity,8,5,8,3
+new_30epoch,test_162.png,Cavity,3,3,7,0
+new_30epoch,test_163.png,Cavity,1,0,3,1
+new_30epoch,test_164.png,Cavity,0,0,3,0
+new_30epoch,test_165.png,Cavity,3,1,1,2
+new_30epoch,test_166.png,Cavity,4,2,2,2
+new_30epoch,test_167.png,Cavity,6,5,4,1
+new_30epoch,test_168.png,Cavity,2,0,3,2
+new_30epoch,test_169.png,Cavity,0,0,8,0
+new_30epoch,test_17.png,Cavity,3,2,6,1
+new_30epoch,test_170.png,Cavity,2,1,4,1
+new_30epoch,test_171.png,Cavity,3,2,5,1
+new_30epoch,test_172.png,Cavity,5,5,1,0
+new_30epoch,test_173.png,Cavity,3,3,4,0
+new_30epoch,test_174.png,Cavity,2,1,3,1
+new_30epoch,test_175.png,Cavity,2,2,5,0
+new_30epoch,test_176.png,Cavity,2,0,2,2
+new_30epoch,test_177.png,Cavity,4,4,4,0
+new_30epoch,test_178.png,Cavity,2,2,7,0
+new_30epoch,test_179.png,Cavity,1,1,4,0
+new_30epoch,test_18.png,Cavity,8,3,2,5
+new_30epoch,test_180.png,Cavity,1,1,7,0
+new_30epoch,test_181.png,Cavity,2,2,4,0
+new_30epoch,test_182.png,Cavity,4,3,2,1
+new_30epoch,test_183.png,Cavity,1,1,3,0
+new_30epoch,test_184.png,Cavity,1,0,5,1
+new_30epoch,test_185.png,Cavity,2,1,6,1
+new_30epoch,test_186.png,Cavity,3,3,6,0
+new_30epoch,test_187.png,Cavity,3,3,4,0
+new_30epoch,test_188.png,Cavity,4,1,7,3
+new_30epoch,test_189.png,Cavity,2,1,4,1
+new_30epoch,test_19.png,Cavity,4,4,1,0
+new_30epoch,test_190.png,Cavity,0,0,6,0
+new_30epoch,test_191.png,Cavity,1,1,4,0
+new_30epoch,test_192.png,Cavity,0,0,3,0
+new_30epoch,test_193.png,Cavity,2,0,5,2
+new_30epoch,test_194.png,Cavity,2,2,2,0
+new_30epoch,test_195.png,Cavity,2,1,7,1
+new_30epoch,test_196.png,Cavity,0,0,5,0
+new_30epoch,test_197.png,Cavity,1,1,4,0
+new_30epoch,test_198.png,Cavity,2,2,0,0
+new_30epoch,test_199.png,Cavity,8,4,1,4
+new_30epoch,test_2.png,Cavity,7,5,5,2
+new_30epoch,test_20.png,Cavity,2,1,5,1
+new_30epoch,test_200.png,Cavity,1,1,3,0
+new_30epoch,test_201.png,Cavity,2,1,3,1
+new_30epoch,test_202.png,Cavity,0,0,3,0
+new_30epoch,test_203.png,Cavity,1,1,4,0
+new_30epoch,test_204.png,Cavity,3,3,3,0
+new_30epoch,test_205.png,Cavity,4,2,6,2
+new_30epoch,test_206.png,Cavity,1,0,0,1
+new_30epoch,test_207.png,Cavity,3,0,2,3
+new_30epoch,test_208.png,Cavity,1,0,4,1
+new_30epoch,test_209.png,Cavity,0,0,0,0
+new_30epoch,test_21.png,Cavity,1,0,6,1
+new_30epoch,test_210.png,Cavity,2,1,8,1
+new_30epoch,test_211.png,Cavity,11,6,1,5
+new_30epoch,test_212.png,Cavity,6,5,3,1
+new_30epoch,test_213.png,Cavity,3,2,6,1
+new_30epoch,test_214.png,Cavity,3,2,3,1
+new_30epoch,test_215.png,Cavity,3,2,2,1
+new_30epoch,test_216.png,Cavity,1,1,8,0
+new_30epoch,test_217.png,Cavity,5,2,3,3
+new_30epoch,test_218.png,Cavity,1,1,2,0
+new_30epoch,test_219.png,Cavity,3,2,5,1
+new_30epoch,test_22.png,Cavity,2,2,4,0
+new_30epoch,test_220.png,Cavity,7,7,6,0
+new_30epoch,test_221.png,Cavity,0,0,4,0
+new_30epoch,test_222.png,Cavity,3,1,3,2
+new_30epoch,test_223.png,Cavity,0,0,6,0
+new_30epoch,test_224.png,Cavity,4,1,3,3
+new_30epoch,test_225.png,Cavity,0,0,3,0
+new_30epoch,test_226.png,Cavity,3,1,5,2
+new_30epoch,test_227.png,Cavity,1,1,8,0
+new_30epoch,test_228.png,Cavity,2,1,2,1
+new_30epoch,test_229.png,Cavity,1,1,4,0
+new_30epoch,test_23.png,Cavity,1,1,1,0
+new_30epoch,test_230.png,Cavity,0,0,8,0
+new_30epoch,test_231.png,Cavity,1,1,2,0
+new_30epoch,test_232.png,Cavity,2,0,2,2
+new_30epoch,test_233.png,Cavity,8,5,7,3
+new_30epoch,test_234.png,Cavity,1,1,6,0
+new_30epoch,test_235.png,Cavity,3,2,7,1
+new_30epoch,test_236.png,Cavity,2,2,5,0
+new_30epoch,test_237.png,Cavity,0,0,5,0
+new_30epoch,test_238.png,Cavity,3,3,6,0
+new_30epoch,test_239.png,Cavity,3,2,4,1
+new_30epoch,test_24.png,Cavity,0,0,0,0
+new_30epoch,test_240.png,Cavity,6,4,2,2
+new_30epoch,test_241.png,Cavity,1,0,4,1
+new_30epoch,test_242.png,Cavity,1,0,6,1
+new_30epoch,test_243.png,Cavity,2,2,2,0
+new_30epoch,test_244.png,Cavity,0,0,2,0
+new_30epoch,test_245.png,Cavity,8,5,3,3
+new_30epoch,test_246.png,Cavity,2,1,9,1
+new_30epoch,test_247.png,Cavity,8,8,5,0
+new_30epoch,test_248.png,Cavity,5,2,7,3
+new_30epoch,test_249.png,Cavity,2,1,4,1
+new_30epoch,test_25.png,Cavity,3,1,1,2
+new_30epoch,test_26.png,Cavity,2,1,1,1
+new_30epoch,test_27.png,Cavity,6,3,5,3
+new_30epoch,test_28.png,Cavity,2,2,3,0
+new_30epoch,test_29.png,Cavity,3,1,3,2
+new_30epoch,test_3.png,Cavity,5,2,2,3
+new_30epoch,test_30.png,Cavity,7,5,6,2
+new_30epoch,test_31.png,Cavity,6,4,3,2
+new_30epoch,test_32.png,Cavity,6,3,4,3
+new_30epoch,test_33.png,Cavity,0,0,8,0
+new_30epoch,test_34.png,Cavity,3,3,3,0
+new_30epoch,test_35.png,Cavity,4,2,4,2
+new_30epoch,test_36.png,Cavity,6,6,1,0
+new_30epoch,test_37.png,Cavity,8,6,3,2
+new_30epoch,test_38.png,Cavity,3,2,4,1
+new_30epoch,test_39.png,Cavity,4,2,5,2
+new_30epoch,test_4.png,Cavity,5,5,3,0
+new_30epoch,test_40.png,Cavity,4,4,6,0
+new_30epoch,test_41.png,Cavity,3,1,8,2
+new_30epoch,test_42.png,Cavity,4,1,3,3
+new_30epoch,test_43.png,Cavity,1,1,9,0
+new_30epoch,test_44.png,Cavity,3,1,0,2
+new_30epoch,test_45.png,Cavity,5,1,3,4
+new_30epoch,test_46.png,Cavity,3,3,2,0
+new_30epoch,test_47.png,Cavity,1,0,5,1
+new_30epoch,test_48.png,Cavity,3,0,2,3
+new_30epoch,test_49.png,Cavity,2,1,2,1
+new_30epoch,test_5.png,Cavity,11,8,6,3
+new_30epoch,test_50.png,Cavity,6,5,5,1
+new_30epoch,test_51.png,Cavity,1,0,6,1
+new_30epoch,test_52.png,Cavity,4,4,4,0
+new_30epoch,test_53.png,Cavity,4,3,4,1
+new_30epoch,test_54.png,Cavity,0,0,10,0
+new_30epoch,test_55.png,Cavity,1,0,10,1
+new_30epoch,test_56.png,Cavity,5,4,1,1
+new_30epoch,test_57.png,Cavity,3,2,5,1
+new_30epoch,test_58.png,Cavity,0,0,1,0
+new_30epoch,test_59.png,Cavity,1,0,3,1
+new_30epoch,test_6.png,Cavity,1,1,9,0
+new_30epoch,test_60.png,Cavity,5,5,8,0
+new_30epoch,test_61.png,Cavity,4,3,4,1
+new_30epoch,test_62.png,Cavity,3,2,4,1
+new_30epoch,test_63.png,Cavity,2,1,6,1
+new_30epoch,test_64.png,Cavity,1,1,2,0
+new_30epoch,test_65.png,Cavity,4,4,6,0
+new_30epoch,test_66.png,Cavity,2,0,6,2
+new_30epoch,test_67.png,Cavity,3,1,3,2
+new_30epoch,test_68.png,Cavity,4,2,0,2
+new_30epoch,test_69.png,Cavity,3,3,4,0
+new_30epoch,test_7.png,Cavity,4,2,7,2
+new_30epoch,test_70.png,Cavity,3,1,2,2
+new_30epoch,test_71.png,Cavity,0,0,5,0
+new_30epoch,test_72.png,Cavity,1,1,3,0
+new_30epoch,test_73.png,Cavity,2,2,2,0
+new_30epoch,test_74.png,Cavity,7,3,6,4
+new_30epoch,test_75.png,Cavity,1,1,6,0
+new_30epoch,test_76.png,Cavity,2,2,6,0
+new_30epoch,test_77.png,Cavity,1,0,2,1
+new_30epoch,test_78.png,Cavity,0,0,2,0
+new_30epoch,test_79.png,Cavity,4,2,5,2
+new_30epoch,test_8.png,Cavity,6,4,7,2
+new_30epoch,test_80.png,Cavity,3,1,3,2
+new_30epoch,test_81.png,Cavity,1,0,3,1
+new_30epoch,test_82.png,Cavity,3,1,8,2
+new_30epoch,test_83.png,Cavity,1,0,1,1
+new_30epoch,test_84.png,Cavity,2,2,7,0
+new_30epoch,test_85.png,Cavity,2,0,4,2
+new_30epoch,test_86.png,Cavity,3,2,4,1
+new_30epoch,test_87.png,Cavity,1,1,7,0
+new_30epoch,test_88.png,Cavity,2,1,2,1
+new_30epoch,test_89.png,Cavity,6,5,6,1
+new_30epoch,test_9.png,Cavity,5,3,4,2
+new_30epoch,test_90.png,Cavity,0,0,0,0
+new_30epoch,test_91.png,Cavity,2,1,6,1
+new_30epoch,test_92.png,Cavity,2,2,6,0
+new_30epoch,test_93.png,Cavity,4,2,3,2
+new_30epoch,test_94.png,Cavity,1,1,3,0
+new_30epoch,test_95.png,Cavity,3,3,8,0
+new_30epoch,test_96.png,Cavity,3,1,7,2
+new_30epoch,test_97.png,Cavity,5,4,4,1
+new_30epoch,test_98.png,Cavity,2,0,2,2
+new_30epoch,test_99.png,Cavity,2,1,4,1

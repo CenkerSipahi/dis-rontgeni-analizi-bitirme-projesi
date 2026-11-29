@@ -1,0 +1,48 @@
+{
+  "split": "test",
+  "n_images": 73,
+  "fixed_thresholds": {
+    "confidence": 0.25,
+    "match_iou": 0.5
+  },
+  "label_quality": {
+    "invalid_rows": 0,
+    "duplicate_rows": 473,
+    "raw_rows": 946
+  },
+  "classes": {
+    "Implant": {
+      "TP": 101,
+      "FP": 15,
+      "FN": 3,
+      "GT": 104,
+      "precision": 0.8706896551724138,
+      "recall": 0.9711538461538461
+    },
+    "Fillings": {
+      "TP": 289,
+      "FP": 137,
+      "FN": 26,
+      "GT": 315,
+      "precision": 0.6784037558685446,
+      "recall": 0.9174603174603174
+    },
+    "Impacted Tooth": {
+      "TP": 25,
+      "FP": 8,
+      "FN": 7,
+      "GT": 32,
+      "precision": 0.7575757575757576,
+      "recall": 0.78125
+    },
+    "Cavity": {
+      "TP": 13,
+      "FP": 18,
+      "FN": 9,
+      "GT": 22,
+      "precision": 0.41935483870967744,
+      "recall": 0.5909090909090909
+    }
+  },
+  "note": "Tek esikli tanisal TP/FP/FN. Ultralytics mAP ve otomatik esik secimindeki Recall ile esit olmak zorunda degildir."
+}

@@ -1,0 +1,108 @@
+{
+  "n_validation_images": 121,
+  "duplicate_annotation_rows_removed": 780,
+  "match_iou": 0.5,
+  "results": [
+    {
+      "confidence": 0.05,
+      "TP": 34,
+      "FP": 158,
+      "FN": 9,
+      "GT": 43,
+      "precision": 0.17708333333333334,
+      "recall": 0.7906976744186046,
+      "f1": 0.28936170212765955
+    },
+    {
+      "confidence": 0.1,
+      "TP": 32,
+      "FP": 111,
+      "FN": 11,
+      "GT": 43,
+      "precision": 0.22377622377622378,
+      "recall": 0.7441860465116279,
+      "f1": 0.3440860215053763
+    },
+    {
+      "confidence": 0.15,
+      "TP": 31,
+      "FP": 89,
+      "FN": 12,
+      "GT": 43,
+      "precision": 0.25833333333333336,
+      "recall": 0.7209302325581395,
+      "f1": 0.3803680981595092
+    },
+    {
+      "confidence": 0.2,
+      "TP": 30,
+      "FP": 75,
+      "FN": 13,
+      "GT": 43,
+      "precision": 0.2857142857142857,
+      "recall": 0.6976744186046512,
+      "f1": 0.40540540540540543
+    },
+    {
+      "confidence": 0.25,
+      "TP": 28,
+      "FP": 64,
+      "FN": 15,
+      "GT": 43,
+      "precision": 0.30434782608695654,
+      "recall": 0.6511627906976745,
+      "f1": 0.41481481481481486
+    },
+    {
+      "confidence": 0.3,
+      "TP": 27,
+      "FP": 53,
+      "FN": 16,
+      "GT": 43,
+      "precision": 0.3375,
+      "recall": 0.627906976744186,
+      "f1": 0.43902439024390244
+    },
+    {
+      "confidence": 0.4,
+      "TP": 22,
+      "FP": 45,
+      "FN": 21,
+      "GT": 43,
+      "precision": 0.3283582089552239,
+      "recall": 0.5116279069767442,
+      "f1": 0.39999999999999997
+    },
+    {
+      "confidence": 0.5,
+      "TP": 19,
+      "FP": 29,
+      "FN": 24,
+      "GT": 43,
+      "precision": 0.3958333333333333,
+      "recall": 0.4418604651162791,
+      "f1": 0.4175824175824176
+    },
+    {
+      "confidence": 0.6,
+      "TP": 13,
+      "FP": 16,
+      "FN": 30,
+      "GT": 43,
+      "precision": 0.4482758620689655,
+      "recall": 0.3023255813953488,
+      "f1": 0.36111111111111105
+    },
+    {
+      "confidence": 0.7,
+      "TP": 10,
+      "FP": 7,
+      "FN": 33,
+      "GT": 43,
+      "precision": 0.5882352941176471,
+      "recall": 0.23255813953488372,
+      "f1": 0.3333333333333333
+    }
+  ],
+  "warning": "Threshold analysis on validation ONLY; test is reserved for final reporting. Predictions are not clinical diagnoses."
+}
